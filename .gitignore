@@ -1,0 +1,8 @@
+/target/
+/data/
+*.sqlite*
+.env
+.env.*
+*x_token*
+*.pem
+*.key

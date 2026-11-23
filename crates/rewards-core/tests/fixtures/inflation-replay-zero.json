@@ -1,0 +1,16 @@
+{
+  "opening": {
+    "pubkey": "8kdWyojyhaZyFqnQu9aCGJkPf7Sedphq2NKNzifZWpR8",
+    "lamports": "1001666240",
+    "data_b64": "AgAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+Je0GKdRyyYFzpvxXm2g7UBhfptzfARX25AgBo8T18ozAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJdltFReKM+25HHrqqhZWsSCvIxmFgd1p0fuphwFjSmCAMqaOwAAAAA8BAAAAAAAAP//////////AAAAAAAAAADX09j8cAAAAAAAAAA="
+  },
+  "runtime_reward": null,
+  "balance_delta": "0",
+  "closing_data_b64": "AgAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+Je0GKdRyyYFzpvxXm2g7UBhfptzfARX25AgBo8T18ozAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJdltFReKM+25HHrqqhZWsSCvIxmFgd1p0fuphwFjSmCAMqaOwAAAAA8BAAAAAAAAP//////////AAAAAAAAAAAmqYwKcgAAAAAAAAA=",
+  "credits": 489803262246,
+  "slot": 468720370,
+  "partition_seed": "CAr9sLX1Z4PZpePQgRXj2bXrxybqG9TPStTXikSzEjqB",
+  "num_partitions": 517,
+  "partition_index": 365,
+  "source": "pre_end GPA, canonical no-signature Geyser write, complete block reward scan, independent finalized vote epochCredits"
+}

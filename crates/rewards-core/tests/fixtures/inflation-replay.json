@@ -1,0 +1,22 @@
+{
+  "opening": {
+    "pubkey": "7Zu4kUUxHcipdGgXiWfCtd71f3FFWsQbLkHaGeMwiddE",
+    "lamports": "2108071591",
+    "data_b64": "AgAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+Jgvy1QEeFvX0y1Bycpbhxqktt8fI6BOpGb3NM02CUp4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPK7zYpHbLvy2Sp7i4JlbDeGjd8iDyTsNyOPpsG5BCxzJ8mDfQAAAADiAwAAAAAAAP//////////AAAAAAAA0D950hWkXAAAAAAAAAA="
+  },
+  "reward": {
+    "pubkey": "7Zu4kUUxHcipdGgXiWfCtd71f3FFWsQbLkHaGeMwiddE",
+    "lamports": "249359",
+    "postBalance": "2108320950",
+    "rewardType": 3,
+    "commission": "",
+    "commissionBps": ""
+  },
+  "closing_data_b64": "AgAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+Jgvy1QEeFvX0y1Bycpbhxqktt8fI6BOpGb3NM02CUp4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPK7zYpHbLvy2Sp7i4JlbDeGjd8iDyTsNyOPpsG5BCxzNpeHfQAAAADiAwAAAAAAAP//////////AAAAAAAA0D/KNM5cYAAAAAAAAAA=",
+  "credits": 413873878218,
+  "slot": 468720370,
+  "source": "real pre_end GPA + confirmed Geyser reward/write + independent finalized getVoteAccounts epochCredits 1084",
+  "partition_seed": "CAr9sLX1Z4PZpePQgRXj2bXrxybqG9TPStTXikSzEjqB",
+  "num_partitions": 517,
+  "partition_index": 365
+}

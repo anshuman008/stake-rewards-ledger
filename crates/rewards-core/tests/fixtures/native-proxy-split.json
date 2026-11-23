@@ -1,0 +1,243 @@
+{
+  "note": "Unmodified captured Native authorization state followed by the real proxy split at slot 468711858.",
+  "opening_write": {
+    "recv_ms": 1794526648311,
+    "filters": [
+      "stake_max_yield"
+    ],
+    "account": {
+      "account": {
+        "pubkey": "JZcBh07ntU6qq8nSge5QV2w0zwMzHDGVPeWU3BB6fZA=",
+        "lamports": "1007984795",
+        "owner": "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+        "executable": false,
+        "rentEpoch": "18446744073709551615",
+        "data": "AQAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+J29wVdGITF+W6tSTuredgZu3XNAgSJv/xYbB7LHu3KyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "writeVersion": "5540037246",
+        "txnSignature": "dHbFzfa4eJ+JVaB31RQaKjulmsNncdoTgTnxgmq1TE6s3JGL9Y1gzW71jaxB6g/cEQRb5TZENiQUPWOJFD2hCQ=="
+      },
+      "slot": "468711807",
+      "isStartup": false,
+      "bankId": "2605415"
+    },
+    "createdAt": "2026-11-12T23:37:28.251Z"
+  },
+  "transaction": {
+    "recv_ms": 1794526659940,
+    "filters": [
+      "programs"
+    ],
+    "transaction": {
+      "transaction": {
+        "signature": "XEHnh3eAwGaDfjT7Cnpf+I9pDd+oeGKV0z6xdPA9p/Tb9EZ+fdfWviHZE87OZlxaJ5Qa8T3AgU1JCN2k/LHWCw==",
+        "isVote": false,
+        "transaction": {
+          "signatures": [
+            "XEHnh3eAwGaDfjT7Cnpf+I9pDd+oeGKV0z6xdPA9p/Tb9EZ+fdfWviHZE87OZlxaJ5Qa8T3AgU1JCN2k/LHWCw=="
+          ],
+          "message": {
+            "header": {
+              "numRequiredSignatures": 1,
+              "numReadonlySignedAccounts": 0,
+              "numReadonlyUnsignedAccounts": 10
+            },
+            "accountKeys": [
+              "C/5HMympiPeIzbS0/wUfZ5H2vz0diFOne6mhFfFVQtw=",
+              "CoboFbS7L1Pf8QcjQ9zSltvk+qZCCUl+0KxiYsKZbSA=",
+              "JZcBh07ntU6qq8nSge5QV2w0zwMzHDGVPeWU3BB6fZA=",
+              "NMEkwiIcnVMHRoufPeWcJ8ZGGvPVVHh3hh6FKG/7ZDg=",
+              "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+              "AwZGb+UhFzL/7K26csOb57yM5bvF9xJrLEObOkAAAAA=",
+              "BUpTWpkpIQZNJOhxYNo4fHw1td28kruB5B+oQEEFRI0=",
+              "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+              "BqHYF6UCBQtoB5Hmzm24jh5bcVD2H8Z5Ck600QAAAAA=",
+              "BqfVFxjHdMkoVmOYaR1etoteuKObS21cc1VbIQAAAAA=",
+              "BqfVFxk1hND+7ZuzQx0TIGvlRCgbV7hWbMU3X/QAAAA=",
+              "C3ltiyYvM00wAtWmUV52OYixEsU6THqOxGVhW2agBks=",
+              "DQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+I=",
+              "M1TitmLI+R7Lgh7TOl04fFDlT70Gp4ulmF7akaW4Ba8="
+            ],
+            "recentBlockhash": "iaUFAEpLWh9P1qivlhBugEbRCWh1ZEA4tX+3NCBC/h8=",
+            "instructions": [
+              {
+                "programIdIndex": 5,
+                "accounts": "",
+                "data": "A+gDAAAAAAAA"
+              },
+              {
+                "programIdIndex": 6,
+                "accounts": "",
+                "data": "eyJvdHgiOnsibSI6W3siaWQiOiJyZWJhbGFuY2VfaGludF9oT2RHeGJwUVZUaXlVYm14IiwidSI6IjkxUGFNMk5GV0tFbjc1MTZncHpWRFhFYm16NHJCOXh1aXZ3Q0daeDZWM05vIiwidCI6ImFyIn1dfX0="
+              },
+              {
+                "programIdIndex": 11,
+                "accounts": "DQAMAAIDBAc=",
+                "data": "V5WEpziJAgAby/E7AAAAACAAAAA4QkE1OTk2MzBGNzZBOENENTBBNTEwODRCNjc2NUQ4QQ=="
+              },
+              {
+                "programIdIndex": 11,
+                "accounts": "DQAMAwEKCAkH",
+                "data": "WpNLslVYBIk="
+              }
+            ],
+            "versioned": true,
+            "addressTableLookups": []
+          }
+        },
+        "meta": {
+          "fee": "5603",
+          "preBalances": [
+            "786895297",
+            "1819362533",
+            "1007984795",
+            "0",
+            "1",
+            "1",
+            "523015235",
+            "1141440",
+            "960480",
+            "1169280",
+            "114979200",
+            "1141440",
+            "0",
+            "1621680"
+          ],
+          "postBalances": [
+            "786889694",
+            "1819362533",
+            "2282880",
+            "1005701915",
+            "1",
+            "1",
+            "523015235",
+            "1141440",
+            "960480",
+            "1169280",
+            "114979200",
+            "1141440",
+            "0",
+            "1621680"
+          ],
+          "innerInstructions": [
+            {
+              "index": 2,
+              "instructions": [
+                {
+                  "programIdIndex": 4,
+                  "accounts": "AwA=",
+                  "data": "CQAAAAv+RzMpqYj3iM20tP8FH2eR9r89HYhTp3upoRXxVULcIAAAAAAAAAA4QkE1OTk2MzBGNzZBOENENTBBNTEwODRCNjc2NUQ4QcgAAAAAAAAABqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+                  "stackHeight": 2
+                },
+                {
+                  "programIdIndex": 7,
+                  "accounts": "AgMM",
+                  "data": "AwAAABvL8TsAAAAA",
+                  "stackHeight": 2
+                }
+              ]
+            },
+            {
+              "index": 3,
+              "instructions": [
+                {
+                  "programIdIndex": 7,
+                  "accounts": "AwEJCggM",
+                  "data": "AgAAAA==",
+                  "stackHeight": 2
+                }
+              ]
+            }
+          ],
+          "innerInstructionsNone": false,
+          "logMessages": [
+            "Program ComputeBudget111111111111111111111111111111 invoke [1]",
+            "Program ComputeBudget111111111111111111111111111111 success",
+            "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr invoke [1]",
+            "Program log: Memo (len 116): \"{\\\"otx\\\":{\\\"m\\\":[{\\\"id\\\":\\\"rebalance_hint_hOdGxbpQVTiyUbmx\\\",\\\"u\\\":\\\"91PaM2NFWKEn7516gpzVDXEbmz4rB9xuivwCGZx6V3No\\\",\\\"t\\\":\\\"ar\\\"}]}}\"",
+            "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr consumed 42398 of 602850 compute units",
+            "Program MemoSq4gqABAXKb96qnH8TysNcWxMyWCqXgDLGmfcHr success",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk invoke [1]",
+            "Program log: Instruction: SplitWithSeed",
+            "Program 11111111111111111111111111111111 invoke [2]",
+            "Program 11111111111111111111111111111111 success",
+            "Program Stake11111111111111111111111111111111111111 invoke [2]",
+            "Program log: Instruction: Split",
+            "Program Stake11111111111111111111111111111111111111 consumed 9810 of 546139 compute units",
+            "Program Stake11111111111111111111111111111111111111 success",
+            "Program data: tD5Pr0uM5RgzVOK2Ysj5HsuCHtM6XTh8UOVPvQani6WYXtqRpbgFryWXAYdO57VOqqvJ0oHuUFdsNM8DMxwxlT3llNwQen2QADTBJMIiHJ1TB0aLnz3lnCfGRhrz1VR4d4YehShv+2Q4G8vxOwAAAAAL/kczKamI94jNtLT/BR9nkfa/PR2IU6d7qaEV8VVC3CAAAAA4QkE1OTk2MzBGNzZBOENENTBBNTEwODRCNjc2NUQ4QQ==",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk consumed 25155 of 560452 compute units",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk success",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk invoke [1]",
+            "Program log: Instruction: Delegate",
+            "Program Stake11111111111111111111111111111111111111 invoke [2]",
+            "Program log: Instruction: DelegateStake",
+            "Program Stake11111111111111111111111111111111111111 consumed 16054 of 524368 compute units",
+            "Program Stake11111111111111111111111111111111111111 success",
+            "Program data: viAVp0bjYfAzVOK2Ysj5HsuCHtM6XTh8UOVPvQani6WYXtqRpbgFrzTBJMIiHJ1TB0aLnz3lnCfGRhrz1VR4d4YehShv+2Q4AAqG6BW0uy9T3/EHI0Pc0pbb5PqmQglJftCsYmLCmW0g",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk consumed 27733 of 535297 compute units",
+            "Program mnspJQyF1KdDEs5c6YJPocYdY1esBgVQFufM2dY9oDk success"
+          ],
+          "logMessagesNone": false,
+          "preTokenBalances": [],
+          "postTokenBalances": [],
+          "rewards": [],
+          "loadedWritableAddresses": [],
+          "loadedReadonlyAddresses": [],
+          "returnDataNone": true,
+          "computeUnitsConsumed": "95436",
+          "costUnits": "97682"
+        },
+        "index": "144"
+      },
+      "slot": "468711858",
+      "bankId": "2605466"
+    },
+    "createdAt": "2026-11-12T23:37:39.881Z"
+  },
+  "writes": [
+    {
+      "recv_ms": 1794526659937,
+      "filters": [
+        "stake_max_yield"
+      ],
+      "account": {
+        "account": {
+          "pubkey": "JZcBh07ntU6qq8nSge5QV2w0zwMzHDGVPeWU3BB6fZA=",
+          "lamports": "2282880",
+          "owner": "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+          "executable": false,
+          "rentEpoch": "18446744073709551615",
+          "data": "AQAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+J29wVdGITF+W6tSTuredgZu3XNAgSJv/xYbB7LHu3KyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+          "writeVersion": "5540145295",
+          "txnSignature": "XEHnh3eAwGaDfjT7Cnpf+I9pDd+oeGKV0z6xdPA9p/Tb9EZ+fdfWviHZE87OZlxaJ5Qa8T3AgU1JCN2k/LHWCw=="
+        },
+        "slot": "468711858",
+        "isStartup": false,
+        "bankId": "2605466"
+      },
+      "createdAt": "2026-11-12T23:37:39.878Z"
+    },
+    {
+      "recv_ms": 1794526659937,
+      "filters": [
+        "stake_max_yield"
+      ],
+      "account": {
+        "account": {
+          "pubkey": "NMEkwiIcnVMHRoufPeWcJ8ZGGvPVVHh3hh6FKG/7ZDg=",
+          "lamports": "1005701915",
+          "owner": "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+          "executable": false,
+          "rentEpoch": "18446744073709551615",
+          "data": "AgAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+J29wVdGITF+W6tSTuredgZu3XNAgSJv/xYbB7LHu3KyAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAqG6BW0uy9T3/EHI0Pc0pbb5PqmQglJftCsYmLCmW0gW17YOwAAAAA8BAAAAAAAAP//////////AAAAAAAAAACukPfliwAAAAAAAAA=",
+          "writeVersion": "5540145296",
+          "txnSignature": "XEHnh3eAwGaDfjT7Cnpf+I9pDd+oeGKV0z6xdPA9p/Tb9EZ+fdfWviHZE87OZlxaJ5Qa8T3AgU1JCN2k/LHWCw=="
+        },
+        "slot": "468711858",
+        "isStartup": false,
+        "bankId": "2605466"
+      },
+      "createdAt": "2026-11-12T23:37:39.878Z"
+    }
+  ]
+}

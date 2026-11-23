@@ -1,0 +1,159 @@
+{
+  "provenance": {
+    "signature": "3aWbiwnGkCALm9pg1QndVHcWjb6LoiZsH3jcVYfoJUADk7WxG5yXs5PsLFBpZmb5xg95r5v3qSeR7JVBUZbGKD4c",
+    "slot": 468920905,
+    "source": "frozen Yellowstone capture; first Native destination write after an unfilled creation/authorization gap",
+    "expected_received_lamports": "186",
+    "expected_unattributed_principal_lamports": "2282880"
+  },
+  "transaction": {
+    "recv_ms": 1794571697269,
+    "filters": [
+      "programs"
+    ],
+    "transaction": {
+      "transaction": {
+        "signature": "gO6ZSN8drVt8+EZH7Hw0o+qsqaWiThce9E5tlYgoHXNVW1F1S3aXJhCU9jCl6Gnc8bwp+7IbrZ6AVs2uVyKSAQ==",
+        "isVote": false,
+        "transaction": {
+          "signatures": [
+            "gO6ZSN8drVt8+EZH7Hw0o+qsqaWiThce9E5tlYgoHXNVW1F1S3aXJhCU9jCl6Gnc8bwp+7IbrZ6AVs2uVyKSAQ=="
+          ],
+          "message": {
+            "header": {
+              "numRequiredSignatures": 1,
+              "numReadonlySignedAccounts": 0,
+              "numReadonlyUnsignedAccounts": 8
+            },
+            "accountKeys": [
+              "mgahUkeOmdUU3N6FGtu169QHA0YRAKvkpZA7/YgOHus=",
+              "FCRe4gPnM6BjKHbu6qKroqi8vDAN5E53b25UVyOqics=",
+              "QeXgPB4AowPvqOkl0BgkYn4K5ylznHaF4V13+1vl3q4=",
+              "e8vSz5t00MlvqQfYzOzVDS+vMXDZkYmU6JQmZQ4jS1o=",
+              "gXZPhMA3X/M1HrZmH0iN3JiZmlZ4YibONH683MSTmEo=",
+              "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+              "BqfVFxjHdMkoVmOYaR1etoteuKObS21cc1VbIQAAAAA=",
+              "BqfVFxk1hND+7ZuzQx0TIGvlRCgbV7hWbMU3X/QAAAA=",
+              "Csi9nX8XrENKtUnjYKWoS84B6FS/zuJjfxI9hOihJm8=",
+              "DZ/+c4mijVZoqWVfTcr1yf91S0ZnbJd2FDJitaL9aFk=",
+              "DbqgwG1uyOD9bOQLV27FNUx0CTyJrF58u9V9HASt8uU=",
+              "YkpPNTrAUG+8Ljlg4uJyftzsej5tK15uipXoeMp+Q8g=",
+              "o+G9FbUXBl7Q3Ssl7CRsPCm4tVcJsuqBLdzOF9uQE58="
+            ],
+            "recentBlockhash": "mpuJPnPA44jGGU/8nJqe91udx+xWRKwjryUDuxBgMxU=",
+            "instructions": [
+              {
+                "programIdIndex": 9,
+                "accounts": "CgwBAgQDCwcGBQkJCAk=",
+                "data": "vDWEl1gyNO4LAAAAJRZQdVYpmynb2r9s2+spjNOwcIOwdC1mEjqihgzeSumRGWWfZrE/HIJtqzFWURcKrdInHE44/zI3Kk+00p2Nh98k7JpNsKWGmlgVv9xWlezm5ZsD8iYDC80micww+EiIAgPM20BLkVdaYE85o177Z2xjbJShPNQ0K3vBiZYf1aayFKYV79bvGDxw4AdykttGVNHwac6YDRMbHKcHJP7LpCZOLPA4rzHRu0UItI/IpJYSdEhLZieqmK6j35O4J/7iJ2wI0ZZCPiIvDK2WQdhIy8jihPQXq+2HIz73ymzz1tQqexdCCu3MMxAjzDFVVhL5Is0JUjJk39+MiOBlavABru6CeE2rAQQ8L9Eu+mehvTCQ2sKdx6uMbGDyB8Ob1tLTrQhyy6rAqqS1EuIKiGDG5YgVUlgmxAPOytvUocK4tC7tn1tN9kj+PCohkDVQlcfQ8/AHpy80yEKwsUOGZuX13hDwyLA6dlB334ARp7smQ/4wh0CcoanX1XnEVeoScwBtDQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+J8Y2ojS8HyKpIBWKHGL8eJ8s2bDoeETWZnP8oD6f1VVboAAAAAAAAAzAIAAAAAAAA="
+              }
+            ],
+            "versioned": false,
+            "addressTableLookups": []
+          }
+        },
+        "meta": {
+          "fee": "5000",
+          "preBalances": [
+            "4536805000",
+            "2316480",
+            "1889760",
+            "2282880",
+            "1096280448",
+            "1141440",
+            "1169280",
+            "114979200",
+            "0",
+            "1141440",
+            "5178240",
+            "17499978",
+            "2672640"
+          ],
+          "postBalances": [
+            "4536800000",
+            "2316480",
+            "1889760",
+            "2283066",
+            "1096280262",
+            "1141440",
+            "1169280",
+            "114979200",
+            "0",
+            "1141440",
+            "5178240",
+            "17499978",
+            "2672640"
+          ],
+          "innerInstructions": [
+            {
+              "index": 0,
+              "instructions": [
+                {
+                  "programIdIndex": 5,
+                  "accounts": "BAMGBws=",
+                  "data": "BAAAALoAAAAAAAAA",
+                  "stackHeight": 2
+                },
+                {
+                  "programIdIndex": 9,
+                  "accounts": "CA==",
+                  "data": "5EWlLlHLmh1yyYOGtqXtLxQkXuID5zOgYyh27uqiq6KovLwwDeROd29uVFcjqonL9Hu1LgAAAACufLUuAAAAAMMCAAAAAAAAe8vSz5t00MlvqQfYzOzVDS+vMXDZkYmU6JQmZQ4jS1p8Y2ojS8HyKpIBWKHGL8eJ8s2bDoeETWZnP8oD6f1VVQ0JSSeBTAXxmvceTNKfFXpFQDBhsrwPRX80H/k4FOfiugAAAAAAAADMAgAAAAAAAA==",
+                  "stackHeight": 2
+                }
+              ]
+            }
+          ],
+          "innerInstructionsNone": false,
+          "logMessages": [
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 invoke [1]",
+            "Program log: Instruction: ClaimSettlementV2",
+            "Program Stake11111111111111111111111111111111111111 invoke [2]",
+            "Program log: Instruction: Withdraw",
+            "Program Stake11111111111111111111111111111111111111 consumed 9428 of 178439 compute units",
+            "Program Stake11111111111111111111111111111111111111 success",
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 invoke [2]",
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 consumed 520 of 166141 compute units",
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 success",
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 consumed 36044 of 200000 compute units",
+            "Program vBoNdEvzMrSai7is21XgVYik65mqtaKXuSdMBJ1xkW4 success"
+          ],
+          "logMessagesNone": false,
+          "preTokenBalances": [],
+          "postTokenBalances": [],
+          "rewards": [],
+          "loadedWritableAddresses": [],
+          "loadedReadonlyAddresses": [],
+          "returnDataNone": true,
+          "computeUnitsConsumed": "36044",
+          "costUnits": "38735"
+        },
+        "index": "197"
+      },
+      "slot": "468920905",
+      "bankId": "2865520"
+    },
+    "createdAt": "2026-11-13T12:08:17.178Z"
+  },
+  "write": {
+    "recv_ms": 1794571697269,
+    "filters": [
+      "stake_max_yield"
+    ],
+    "account": {
+      "account": {
+        "pubkey": "e8vSz5t00MlvqQfYzOzVDS+vMXDZkYmU6JQmZQ4jS1o=",
+        "lamports": "2283066",
+        "owner": "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+        "executable": false,
+        "rentEpoch": "18446744073709551615",
+        "data": "AQAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+J8Y2ojS8HyKpIBWKHGL8eJ8s2bDoeETWZnP8oD6f1VVQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "writeVersion": "6072199266",
+        "txnSignature": "gO6ZSN8drVt8+EZH7Hw0o+qsqaWiThce9E5tlYgoHXNVW1F1S3aXJhCU9jCl6Gnc8bwp+7IbrZ6AVs2uVyKSAQ=="
+      },
+      "slot": "468920905",
+      "isStartup": false,
+      "bankId": "2865520"
+    },
+    "createdAt": "2026-11-13T12:08:17.177Z"
+  }
+}

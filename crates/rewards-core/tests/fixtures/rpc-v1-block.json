@@ -1,0 +1,92 @@
+{
+  "slot": 468703380,
+  "fixture_note": "Real RPC block metadata plus one real version-1 transaction; other transactions omitted for fixture size.",
+  "block": {
+    "blockHeight": 446718906,
+    "blockTime": 1794524832,
+    "blockhash": "77NwahRHeKRCF5LoHaCpLTrhXPZ2WCjQhFBc7WL6fGu",
+    "parentSlot": 468703379,
+    "previousBlockhash": "8jRe5Kew5ZQMeYeKPhDbMWgCmFnpNyadRY7HBb4FFdRy",
+    "rewards": [
+      {
+        "commission": null,
+        "lamports": 7006039,
+        "postBalance": 7541205906,
+        "pubkey": "BFmqBsaGjeYA7gHpReKmnVkRyhqiMmHoR9ttv1crWmzy",
+        "rewardType": "Fee"
+      }
+    ],
+    "transactions": [
+      {
+        "meta": {
+          "computeUnitsConsumed": 602,
+          "costUnits": 2059,
+          "err": null,
+          "fee": 12576,
+          "innerInstructions": [],
+          "loadedAddresses": {
+            "readonly": [],
+            "writable": []
+          },
+          "logMessages": [
+            "Program ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch invoke [1]",
+            "Program ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch consumed 602 of 652 compute units",
+            "Program ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch success"
+          ],
+          "postBalances": [
+            5689433966,
+            21701760,
+            1844441
+          ],
+          "postTokenBalances": [],
+          "preBalances": [
+            5689446542,
+            21701760,
+            1844441
+          ],
+          "preTokenBalances": [],
+          "rewards": [],
+          "status": {
+            "Ok": null
+          }
+        },
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              "83TSSS7qojPowqrrvH23mCrhEJjnJG2ygaf7FEq9ZgKC",
+              "HLixVmXdBqzP1sXT9au4BHcvUjDgx5ev16cEJdd9tUSM",
+              "ojh19ojaKduoJZuaJADhcVGp4xt1TcdAvZmpVsCorch"
+            ],
+            "header": {
+              "numReadonlySignedAccounts": 0,
+              "numReadonlyUnsignedAccounts": 1,
+              "numRequiredSignatures": 1
+            },
+            "instructions": [
+              {
+                "accounts": [
+                  0,
+                  1
+                ],
+                "data": "aATYrmj1tzp3Dy1D9KWHT9UC8C9ByUqaivdFLo5yQVWV52XEsnGZjQQqiD9bU15ioa7g5jfDGC3E3e4FYqF7YLCpJyMkzGxSdNtqHsg7H1RpUQNRV9QihNB49gDygd45hatZSamKgb5rebveLZzEtukXJiwo1bbmQd6TTFpbBdA2TATrPjAimKaNUtLm2qYgaA1m3zoCSbGbT26sH4W8GSzJ47X5xyEuZvJCxkk2kGTqePqaur2Bh6Mg6igkpiTRy6FGpu95pVSJvphkX2vixGaaDbKEa9xtPL1Rr6Vf3ec1ZZkSZzVQCo7SKoBmdxPU6wtZYEN5GSfcEvV5aFkL6svau7r7RHaYopre1iTPhYoBD3nr4tWvBGxusffGwVnDhsRSV6SiPLC5iAMfANN8dEHAWBwUDQcfF9d84A4UBkKyBiNVv18tznPBGRZ8s7nkp9Gy7NcqWQ7tPrPosPoaBbuy8AugZ6XfKDTWuEDy679H11VVYs2qzEeLduNHmCxnriVBmZvDxDxsKZYBNu3",
+                "programIdIndex": 2,
+                "stackHeight": 1
+              }
+            ],
+            "recentBlockhash": "6y5DRMfm8nXASz21HXePk5Ca23MvCwQVN2PKzeokhYzE",
+            "transactionConfig": {
+              "computeUnitLimit": 652,
+              "heapSize": 32768,
+              "loadedAccountsDataSizeLimit": 174144,
+              "priorityFee": 7576
+            }
+          },
+          "signatures": [
+            "4uwDK8TZXNYujwWApN3jH8GyPEoeitNofj6JYMhbmk8FpeQ48q8i6N3DviQWqPts4jaCxhS7H1nMyPsjhWXALZJY"
+          ]
+        },
+        "version": 1
+      }
+    ]
+  }
+}

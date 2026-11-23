@@ -1,0 +1,299 @@
+{
+  "write": {
+    "recv_ms": 1794572389860,
+    "filters": [
+      "stake_max_yield"
+    ],
+    "account": {
+      "account": {
+        "pubkey": "B33GcmhP8QmItORQDY6/4lOGBZHQ6RDmYngNpYENsIQ=",
+        "lamports": "1004000001",
+        "owner": "BqHYF5E3VCqYNDe9/ip6slV/U1yKeHIraKSdwAAAAAA=",
+        "executable": false,
+        "rentEpoch": "18446744073709551615",
+        "data": "AQAAAIDVIgAAAAAADQlJJ4FMBfGa9x5M0p8VekVAMGGyvA9FfzQf+TgU5+I2c27ImGvyU7r7zTLBQdzIRfgqFvDO/OIYovq6/QyxaAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=",
+        "writeVersion": "6080869914",
+        "txnSignature": "kG0itwul4Q72TzZMMxgfaoN6clNx4CeJUbqAoXS5ulyhrq1n5nSuYkDJbG5ZRyS9CciWYIoTELEGE+2t9zxRAw=="
+      },
+      "slot": "468924099",
+      "isStartup": false,
+      "bankId": "2870310"
+    },
+    "createdAt": "2026-11-13T12:19:49.786Z"
+  },
+  "transaction": {
+    "createdAt": "signature_repair",
+    "filters": [
+      "rpc_backfill"
+    ],
+    "provenance": "rpc_backfill",
+    "recv_ms": 0,
+    "rpc_endpoint": "https://api.mainnet-beta.solana.com",
+    "signature_repair": {
+      "account_write_txn_signature": "3tUhbKaMLHRPicxH2FCWjqA1cGZKFnGDXFe6LhtYsejy8UuCjS6Lf6SwY5LFTQXQf6cFoTjNN7uFUWMWdyz57WhG",
+      "finalized_block_index": 10,
+      "raw_evidence": "data/proofs-final/repair-capture/signature-rpc"
+    },
+    "transaction": {
+      "slot": "468924099",
+      "transaction": {
+        "index": "10",
+        "isVote": false,
+        "meta": {
+          "computeUnitsConsumed": "2850",
+          "costUnits": "9635",
+          "fee": "5000",
+          "innerInstructions": [],
+          "innerInstructionsNone": false,
+          "loadedReadonlyAddresses": [],
+          "loadedWritableAddresses": [],
+          "logMessages": [
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success",
+            "Program 11111111111111111111111111111111 invoke [1]",
+            "Program 11111111111111111111111111111111 success"
+          ],
+          "logMessagesNone": false,
+          "postBalances": [
+            "47457086",
+            "593379873",
+            "18234371701",
+            "156153761831",
+            "230647842",
+            "10000001",
+            "5000001",
+            "10000002",
+            "11989940",
+            "5000001",
+            "1865561033",
+            "3108703294",
+            "10000002",
+            "5000001",
+            "25000001",
+            "3682101448",
+            "4044211674",
+            "3276454213",
+            "3032609548",
+            "1004000001",
+            "1"
+          ],
+          "postTokenBalances": [],
+          "preBalances": [
+            "47462105",
+            "593379872",
+            "18234371700",
+            "156153761830",
+            "230647841",
+            "10000000",
+            "5000000",
+            "10000001",
+            "11989939",
+            "5000000",
+            "1865561032",
+            "3108703293",
+            "10000001",
+            "5000000",
+            "25000000",
+            "3682101447",
+            "4044211673",
+            "3276454212",
+            "3032609547",
+            "1004000000",
+            "1"
+          ],
+          "preTokenBalances": [],
+          "rewards": []
+        },
+        "signature": "kG0itwul4Q72TzZMMxgfaoN6clNx4CeJUbqAoXS5ulyhrq1n5nSuYkDJbG5ZRyS9CciWYIoTELEGE+2t9zxRAw==",
+        "transaction": {
+          "message": {
+            "accountKeys": [
+              "4nkGSQDrNvGMSnnBblJtiL901ZxmU3BJUf01VDVrjLY=",
+              "Grj0XE0OL0vv6BjhToeohSGtsSPHe78aUqNc7CU/gIs=",
+              "HJWf3+Jq7BcSb8+DCziI5dOdFU3jM/056oRf1lZ5M2Q=",
+              "LsGcZH7ki6sSsZrDV84OJQSZxZj5o5qUBST2j53QvB0=",
+              "NnNuyJhr8lO6+80ywUHcyEX4KhbwzvziGKL6uv0MsWg=",
+              "NvXO8le+/cSbjJ2+nOCMwaXZBEcUiTqDa0mCii+UOTE=",
+              "M6cgohIOnjFtJIOhJVs4lv7MIdFMHxTQ9qanlzKsJLI=",
+              "cd7kVMKMrRcBK0WLdGtnyhUCgRxrjJ9brdRCAWleTTM=",
+              "c8GtxS950RdyZC+ZYZrdMLgL3p5fbAzGctPw7XezDFI=",
+              "eGPhUUVIjUMAL0yL+oU35rXrAU7/rkfw5NjHcBsvuE8=",
+              "gvneE2iedLENjzyyQVeFMsqprVarZtfpp9mz0bRfr/Q=",
+              "hKO1RB8OdM89xoMyKm523nuKaf8Wx6it2uJoDn5AGog=",
+              "rPBxwkHeW3FQFOx4XaW4YrCF9yL24egWujZMmhdvFOk=",
+              "xO6kfu4P/EvXTfp+HfeYyPJN0rX42T3DabSAIey6heM=",
+              "zH44XIUZ7V/M2uMFO1RYI2NYouEBCaBn2qOGTP8ZtMQ=",
+              "1Kzy90rlDpZ2yRFNm1aLzCoTt35rG71MRtF3/W+xBxU=",
+              "5YFUyTL3t4f89JOOqDed9Uj8cfXKAa4KpgLlu8ZUk3w=",
+              "8MYk1c/l1WeyDIliqRKtCkzTergX6Au14kDuxR98I+Q=",
+              "9P9xZUY+AB7jmY5sHpDh17QI4jbVBvucvyaVw9dvplE=",
+              "B33GcmhP8QmItORQDY6/4lOGBZHQ6RDmYngNpYENsIQ=",
+              "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA="
+            ],
+            "addressTableLookups": [],
+            "header": {
+              "numReadonlySignedAccounts": 0,
+              "numReadonlyUnsignedAccounts": 1,
+              "numRequiredSignatures": 1
+            },
+            "instructions": [
+              {
+                "accounts": "AAI=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAM=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "ABA=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAs=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAg=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAQ=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "ABM=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AA4=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAU=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAo=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAE=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AA8=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAk=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAw=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AA0=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAc=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "ABE=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "ABI=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              },
+              {
+                "accounts": "AAY=",
+                "data": "AgAAAAEAAAAAAAAA",
+                "programIdIndex": 20,
+                "stackHeight": 1
+              }
+            ],
+            "recentBlockhash": "QUop+STAJg0fcDU0QrZ87zlPz3/9EquZvXjrv2ShDxQ=",
+            "versioned": false
+          },
+          "signatures": [
+            "kG0itwul4Q72TzZMMxgfaoN6clNx4CeJUbqAoXS5ulyhrq1n5nSuYkDJbG5ZRyS9CciWYIoTELEGE+2t9zxRAw=="
+          ]
+        }
+      }
+    }
+  }
+}

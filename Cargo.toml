@@ -1,5 +1,5 @@
 [workspace]
-members = ["crates/rewards-core"]
+members = ["crates/rewards-core", "crates/rewards-recorder"]
 default-members = ["crates/rewards-core"]
 resolver = "2"
 

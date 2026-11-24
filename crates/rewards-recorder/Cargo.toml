@@ -1,0 +1,29 @@
+[package]
+name = "rewards-recorder"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "marinade-recorder"
+path = "src/main.rs"
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+clap.workspace = true
+rewards-core = { path = "../rewards-core" }
+serde_json.workspace = true
+reqwest.workspace = true
+chrono = "0.4"
+fs2 = "0.4"
+futures = "0.3"
+prost = "0.14"
+prost-reflect = { version = "0.16", features = ["serde"] }
+tokio = { version = "1", features = ["macros", "rt-multi-thread", "signal", "time"] }
+yellowstone-grpc-client = "=17.0.0"
+yellowstone-grpc-proto = "=14.0.1"
+
+[build-dependencies]
+protoc-bin-vendored = "3.3"

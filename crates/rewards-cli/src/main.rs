@@ -22,6 +22,8 @@ struct Cli {
 }
 #[derive(Subcommand)]
 enum Command {
+    /// Replay verified and missing-block cases from a bundled mainnet inflation sample.
+    Demo,
     /// Collect, verify, and report the pinned historical epoch-1080 account audit.
     Backtest {
         /// Earned epoch to audit; the historical backtest currently supports only 1080.
@@ -350,6 +352,7 @@ enum Command {
 }
 fn main() -> Result<()> {
     match Cli::parse().command {
+        Command::Demo => output(&direct_stake::demo()?)?,
         Command::Backtest {
             epoch,
             out,

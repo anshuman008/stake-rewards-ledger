@@ -178,9 +178,63 @@ fn matched_credit(rewards: &[Value], key: &str, credit: &Value) -> Result<Option
     Ok(matches.then_some(amount))
 }
 
+/// Supply recorded RPC data to the same statement builder used for a live lookup.
+pub fn demo() -> Result<Value> {
+    let fixture: Value = serde_json::from_str(include_str!("fixtures/stake-rewards-1084.json"))?;
+    let epoch = number(&fixture["earned_epoch"])?;
+    let credits = fixture["credits"]
+        .as_object()
+        .context("missing demo credits")?;
+    let accounts: Vec<_> = credits.keys().cloned().collect();
+    let mut scenarios = Vec::new();
+    for (scenario, block) in [
+        ("complete", &fixture["block"]),
+        ("missing_block", &Value::Null),
+    ] {
+        let report = statement(&[], &accounts, epoch, |method, params| match method {
+            "getEpochInfo" => Ok(json!({"epoch":epoch + 2})),
+            "getInflationReward" if params[1]["epoch"] == epoch => {
+                let mut results = Vec::new();
+                for address in array(&params[0])? {
+                    results.push(
+                        credits
+                            .get(text(address)?)
+                            .context("unknown demo account")?,
+                    );
+                }
+                Ok(json!(results))
+            }
+            "getBlock" if params[0] == fixture["effective_slot"] => Ok(block.clone()),
+            _ => anyhow::bail!("request outside demo fixture: {method}"),
+        })?;
+        scenarios.push(json!({
+            "scenario":scenario,
+            "earned_epoch":epoch,
+            "stake_accounts":accounts.len(),
+            "verified_accounts":report["verified_accounts"],
+            "unverified_accounts":report["accounts_with_unverified_rpc_credits"],
+            "verified_inflation_subtotal_lamports":report["verified_inflation_subtotal_lamports"],
+        }));
+    }
+    Ok(json!(scenarios))
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn demo_excludes_all_four_credits_when_the_block_is_unavailable() {
+        let scenarios = demo().unwrap();
+        assert_eq!(scenarios[0]["verified_accounts"], 4);
+        assert_eq!(
+            scenarios[0]["verified_inflation_subtotal_lamports"],
+            "1974616"
+        );
+        assert_eq!(scenarios[1]["unverified_accounts"], 4);
+        assert_eq!(scenarios[1]["verified_accounts"], 0);
+        assert_eq!(scenarios[1]["verified_inflation_subtotal_lamports"], "0");
+    }
 
     #[test]
     fn requires_unambiguous_stake_credit_and_matching_post_balance() {
